@@ -109,7 +109,7 @@ public class DynamicDataSourceFilter extends OncePerRequestFilter {
 
 	public DbCredentialWrapper dbCredentials(String companyName) throws Exception {
 
-		String url = "jdbc:postgresql://localhost:5432/bugtracker_admin";
+		String url = "jdbc:postgresql://monorail.proxy.rlwy.net:33231/bugtracker_admin";
 		String username = "BugTracker_admin";
 		String password = "BugTrackerAdmin";
 
