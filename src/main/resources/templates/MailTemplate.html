@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head>
+<meta charset="UTF-8">
+<title>User Mail Template</title>
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        margin: 0;
+        padding: 0;
+    }
+
+    .email-container {
+        width: 100%;
+        max-width: 650px;
+        margin: 0 auto;
+        border: 1px solid #ddd;
+        border-radius: 8px;
+        background-color: #f4f4f4;
+    }
+
+    .email-header {
+        display: flex;
+        background-color: black;
+        color: white;
+        padding: 20px;
+    }
+
+    .email-header h3 {
+        font-size: 2.34rem;
+        margin: 8px 10px;
+        color: white;
+    }
+
+    .email-header img {
+        width: 60px;
+        height: auto;
+    }
+
+    .email-content {
+        padding: 20px;
+        background-color: #fff;
+    }
+
+    h1 {
+        color: #ff9559;
+        font-size: 24px;
+    }
+
+    p {
+        font-size: 16px;
+        line-height: 1.5;
+    }
+
+    .footer {
+        font-size: 12px;
+        text-align: center;
+        color: gray;
+        padding: 10px;
+        background-color: #f4f4f4;
+    }
+
+    .footer a {
+        color: #4CAF50;
+        text-decoration: none;
+    }
+</style>
+</head>
+<body>
+	 <div class="email-container">
+        <div class="email-header">
+           <img src="@{../static/assets/img/Logo.png}" alt="Bug Tracker">
+        </div>
+        <div class="email-content">
+            <h1>Welcome, <span th:text="${name}"></span>!</h1>
+            <p>Your Credentials</p>
+            <table style="width: 100%; max-width: 500px; margin: 0 30px; border-collapse: collapse;">
+                <tr>
+                    <td style="padding: 10px; font-weight: bold; color: #333;">Username:</td>
+                    <td style="padding: 10px; color: #333;"><span th:text="${username}"></span></td>
+                </tr>
+                <tr>
+                    <td style="padding: 10px; font-weight: bold; color: #333;">Password:</td>
+                    <td style="padding: 10px; color: #333;"><span th:text="${password}"></span></td>
+                </tr>
+            </table>
+            <p>If you have any questions or need assistance, feel free to reach out us.</p>
+        </div>
+        <div class="footer">
+            <p>Best regards,<br>Bug Tracker Admin</p>
+            <p>Need help? <br>Contact Admin or Contact us @logeshkannatesting@gmail.com</p>
+        </div>
+    </div>
+</body>
+</html>

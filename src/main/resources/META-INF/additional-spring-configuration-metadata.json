@@ -1,0 +1,47 @@
+{"properties": [
+  {
+    "name": "security.jwt.secret-Key",
+    "type": "java.lang.String",
+    "description": "A description for 'security.jwt.secret-Key'"
+  },
+  {
+    "name": "eureka.instance.hostname",
+    "type": "java.lang.String",
+    "description": "A description for 'eureka.instance.hostname'"
+  },
+  {
+    "name": "eureka.client.register-with-eureka",
+    "type": "java.lang.String",
+    "description": "A description for 'eureka.client.register-with-eureka'"
+  },
+  {
+    "name": "eureka.client.fetch-registry",
+    "type": "java.lang.String",
+    "description": "A description for 'eureka.client.fetch-registry'"
+  },
+  {
+    "name": "admin.db.password",
+    "type": "java.lang.String",
+    "description": "A description for 'admin.db.password'"
+  },
+  {
+    "name": "admin.db.username",
+    "type": "java.lang.String",
+    "description": "A description for 'admin.db.username'"
+  },
+  {
+    "name": "admin.db.url",
+    "type": "java.lang.String",
+    "description": "A description for 'admin.db.url'"
+  },
+  {
+    "name": "hibernate.show_sql",
+    "type": "java.lang.String",
+    "description": "A description for 'hibernate.show_sql'"
+  },
+  {
+    "name": "hibernate.format_sql",
+    "type": "java.lang.String",
+    "description": "A description for 'hibernate.format_sql'"
+  }
+]}
