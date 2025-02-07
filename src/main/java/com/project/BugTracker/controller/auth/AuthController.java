@@ -3,6 +3,7 @@ package com.project.BugTracker.controller.auth;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.http.ResponseEntity;
 import org.springframework.security.access.prepost.PreAuthorize;
+import org.springframework.web.bind.annotation.GetMapping;
 import org.springframework.web.bind.annotation.PostMapping;
 import org.springframework.web.bind.annotation.RequestBody;
 import org.springframework.web.bind.annotation.RequestMapping;
@@ -35,7 +36,7 @@ public class AuthController {
 
 	@PostMapping("admin/signup")
 	public ResponseEntity<HttpResponse> adminSignUp(@Valid @RequestBody AdminSignUpDto signupData) {
-		dataSourceCnfig.initializeDataSources();
+//		dataSourceCnfig.initializeDataSources();
 		return authService.adminSignUp(signupData);
 	}
 
@@ -107,4 +108,9 @@ public class AuthController {
 		return authService.logout(request);
 	}
 
+	@GetMapping("feign/get")
+	public String getData() {
+		return "Api hitted";
+	}
+	
 }
